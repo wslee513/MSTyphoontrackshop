@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 23:20:04 UTC",
+ "generated_at": "2026-12-18 00:20:06 UTC",
  "source": "Open-Meteo Google WeatherNext 2 Ensemble Mean (free API)",
  "api": "https://ensemble-api.open-meteo.com/v1/ensemble",
  "model": "google_weathernext2_ensemble_mean",
@@ -13,21 +13,21 @@
      "tau": 0,
      "lat": 28.9,
      "lon": 149.9,
-     "time_utc": "2026-12-17T00:00",
-     "wind_kt_10m": 22.6,
-     "wind_kt_100m": 25.5,
-     "pressure_hpa": 1022.3,
-     "temp_c": 22.2
+     "time_utc": "2026-12-18T00:00",
+     "wind_kt_10m": 14.2,
+     "wind_kt_100m": 16.1,
+     "pressure_hpa": 1020.3,
+     "temp_c": 24.0
     },
     {
      "tau": 24,
      "lat": 36.45,
      "lon": 168.2,
-     "time_utc": "2026-12-17T00:00",
-     "wind_kt_10m": 13.8,
-     "wind_kt_100m": 14.6,
-     "pressure_hpa": 1027.3,
-     "temp_c": 10.9
+     "time_utc": "2026-12-18T00:00",
+     "wind_kt_10m": 10.6,
+     "wind_kt_100m": 11.3,
+     "pressure_hpa": 1030.7,
+     "temp_c": 12.9
     }
    ]
   }
