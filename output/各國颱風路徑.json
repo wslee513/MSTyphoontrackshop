@@ -15,6 +15,12 @@
               "wind_kt": 65
             },
             {
+              "tau": 12,
+              "lat": 33.0,
+              "lon": 161.8,
+              "wind_kt": 55
+            },
+            {
               "tau": 24,
               "lat": 36.7,
               "lon": 170.4,
@@ -33,6 +39,12 @@
               "wind_kt": 65
             },
             {
+              "tau": 12,
+              "lat": 31.0,
+              "lon": 156.3,
+              "wind_kt": 55
+            },
+            {
               "tau": 24,
               "lat": 36.2,
               "lon": 166.0,
@@ -49,11 +61,17 @@
               "lat": 28.9,
               "lon": 149.9,
               "wind_kt": 58
+            },
+            {
+              "tau": 12,
+              "lat": 31.6,
+              "lon": 157.7,
+              "wind_kt": null
             }
           ]
         }
       ],
-      "_fetch_name": "CEMPAKA_2026",
+      "_fetch_name": "CEMPAKA_2027",
       "_storm_name_cn": "查帕卡",
       "_max_wind_ms": 30,
       "_cwa_fc_mws_map": {
@@ -311,7 +329,8 @@
       "_td_no": "35",
       "_td_state_map": {
         "12": "變性為溫帶氣旋"
-      }
+      },
+      "_source": "txt"
     }
   ]
 }
